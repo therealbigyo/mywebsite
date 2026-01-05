@@ -1,0 +1,151 @@
+/* Minimal, theme-friendly styling for the toolkit */
+
+.rfg-card {
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 10px;
+  padding: 14px 14px;
+  margin: 16px 0;
+  background: rgba(255, 255, 255, 0.7);
+}
+
+.rfg-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 10px;
+}
+
+.rfg-row {
+  display: grid;
+  grid-template-columns: 140px 1fr;
+  gap: 10px;
+  align-items: center;
+  margin: 8px 0;
+}
+
+.rfg-row label {
+  font-weight: 600;
+}
+
+.rfg-row input,
+.rfg-row select,
+.rfg-row textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 10px;
+  border: 1px solid rgba(0, 0, 0, 0.2);
+  border-radius: 8px;
+}
+
+.rfg-row textarea {
+  min-height: 74px;
+  resize: vertical;
+}
+
+.rfg-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.rfg-btn {
+  display: inline-block;
+  padding: 8px 12px;
+  border-radius: 10px;
+  border: 1px solid rgba(0, 0, 0, 0.18);
+  background: #111;
+  color: #fff;
+  text-decoration: none;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.rfg-btn.secondary {
+  background: #fff;
+  color: #111;
+}
+
+.rfg-btn.danger {
+  background: #b00020;
+  border-color: rgba(176, 0, 32, 0.5);
+}
+
+.rfg-muted {
+  color: rgba(0, 0, 0, 0.7);
+  font-size: 0.95em;
+}
+
+.rfg-out {
+  white-space: pre-wrap;
+  background: rgba(0, 0, 0, 0.04);
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 10px;
+  padding: 10px 12px;
+  margin-top: 10px;
+}
+
+.rfg-kpis {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 10px;
+  margin: 10px 0 0 0;
+}
+
+.rfg-kpi {
+  border: 1px dashed rgba(0, 0, 0, 0.25);
+  border-radius: 10px;
+  padding: 10px 12px;
+  background: rgba(255, 255, 255, 0.55);
+}
+
+.rfg-kpi .label {
+  font-size: 0.85em;
+  color: rgba(0, 0, 0, 0.65);
+}
+
+.rfg-kpi .value {
+  font-weight: 800;
+  font-size: 1.2em;
+}
+
+.rfg-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.rfg-table th,
+.rfg-table td {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.12);
+  padding: 8px 8px;
+  vertical-align: top;
+  text-align: left;
+}
+
+.rfg-table th {
+  font-size: 0.92em;
+  color: rgba(0, 0, 0, 0.75);
+}
+
+.rfg-table td .rfg-btn {
+  padding: 6px 10px;
+  border-radius: 9px;
+  font-size: 0.9em;
+}
+
+.rfg-small {
+  font-size: 0.9em;
+}
+
+.rfg-inline {
+  display: inline-flex;
+  gap: 6px;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.rfg-hr {
+  border: 0;
+  border-top: 1px solid rgba(0, 0, 0, 0.12);
+  margin: 12px 0;
+}
