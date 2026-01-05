@@ -1,14 +1,23 @@
 ---
 title: Welcome to My Website
 ---
-# Welcome to My Lead Generation Website
+# Lead Generation Website (Fast, Legit Revenue System)
 
-This website helps generate leads for local businesses. 
+This website helps generate leads for local businesses with a **paid-pilot → retainer** model.
+
+## Start here
+
+- **48-hour playbook**: [Revenue Sprint](/revenue-sprint)
+- **Pricing**: [Pricing](/pricing)
 
 ## Services
 - Lead Generation
 - SEO Optimization
 - Web Development
+
+## The offer (example)
+
+I help local businesses install a simple lead pipeline (landing page + tracking + one acquisition channel) in **7–14 days**. If it’s not a fit, you’ll know quickly.
 
 ## Contact Us
 Fill out the form below to get in touch with us!

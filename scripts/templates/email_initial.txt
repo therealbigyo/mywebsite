@@ -1,0 +1,10 @@
+Subject: quick idea for {{business_name}}
+
+Hi {{contact_name}},
+
+I was looking at {{business_name}} and noticed: {{personalization_note}}
+
+I help {{city}} businesses set up a simple lead pipeline (landing page + tracking + one channel) in 7–14 days.
+Would you be open to a 10-minute call this week to see if it’s a fit?
+
+— {{sender_name}}

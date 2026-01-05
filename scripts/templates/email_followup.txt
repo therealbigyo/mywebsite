@@ -1,0 +1,8 @@
+Subject: Re: quick idea for {{business_name}}
+
+Hi {{contact_name}} — circling back.
+
+If helpful, I can share a 3-bullet “quick wins” plan based on {{website}}.
+Worth a 10-minute call?
+
+— {{sender_name}}

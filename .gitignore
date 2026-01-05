@@ -1,0 +1,6 @@
+# Generated outreach drafts
+scripts/outreach_emails/
+
+# Local lead list (keep private)
+scripts/leads.csv
+
